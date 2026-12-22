@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Assessing generalization in superconducting critical temperature prediction across chemical systems"
+authors:
+  - family-names: Rakhine
+    given-names: Nea Jaw
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/neajaw/sc-tc-generalization"
+keywords:
+  - superconductivity
+  - critical temperature
+  - machine learning
+  - out-of-distribution generalization
+  - SHAP
